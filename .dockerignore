@@ -1,0 +1,5 @@
+.git
+weights/*.pt
+output
+data
+out
